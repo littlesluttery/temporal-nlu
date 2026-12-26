@@ -1,0 +1,13 @@
+{
+  "country": "JP",
+  "label": "日本",
+  "holidays": [
+    {"key": "new_year", "name": "New Year's Day", "type": "fixed", "month": 1, "day": 1},
+    {"key": "coming_of_age_day", "name": "Coming of Age Day", "type": "nth_weekday", "month": 1, "weekday": "mon", "nth": 2},
+    {"key": "national_foundation_day", "name": "National Foundation Day", "type": "fixed", "month": 2, "day": 11},
+    {"key": "showa_day", "name": "Showa Day", "type": "fixed", "month": 4, "day": 29},
+    {"key": "constitution_memorial_day", "name": "Constitution Memorial Day", "type": "fixed", "month": 5, "day": 3},
+    {"key": "childrens_day", "name": "Children's Day", "type": "fixed", "month": 5, "day": 5},
+    {"key": "culture_day", "name": "Culture Day", "type": "fixed", "month": 11, "day": 3}
+  ]
+}

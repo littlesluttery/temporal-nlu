@@ -1,0 +1,13 @@
+{
+  "country": "GB",
+  "label": "英国",
+  "holidays": [
+    {"key": "new_year", "name": "New Year's Day", "type": "fixed", "month": 1, "day": 1},
+    {"key": "good_friday", "name": "Good Friday", "type": "easter", "offset": -2},
+    {"key": "easter_monday", "name": "Easter Monday", "type": "easter", "offset": 1},
+    {"key": "early_may_bank_holiday", "name": "Early May Bank Holiday", "type": "nth_weekday", "month": 5, "weekday": "mon", "nth": 1},
+    {"key": "summer_bank_holiday", "name": "Summer Bank Holiday", "type": "nth_weekday", "month": 8, "weekday": "mon", "nth": -1},
+    {"key": "christmas", "name": "Christmas Day", "type": "fixed", "month": 12, "day": 25},
+    {"key": "boxing_day", "name": "Boxing Day", "type": "fixed", "month": 12, "day": 26}
+  ]
+}

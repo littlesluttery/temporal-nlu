@@ -1,0 +1,13 @@
+{
+  "country": "US",
+  "label": "美国",
+  "holidays": [
+    {"key": "new_year", "name": "New Year's Day", "type": "fixed", "month": 1, "day": 1},
+    {"key": "mlk_day", "name": "Martin Luther King Jr. Day", "type": "nth_weekday", "month": 1, "weekday": "mon", "nth": 3},
+    {"key": "memorial_day", "name": "Memorial Day", "type": "nth_weekday", "month": 5, "weekday": "mon", "nth": -1},
+    {"key": "independence_day", "name": "Independence Day", "type": "fixed", "month": 7, "day": 4},
+    {"key": "labor_day", "name": "Labor Day", "type": "nth_weekday", "month": 9, "weekday": "mon", "nth": 1},
+    {"key": "thanksgiving", "name": "Thanksgiving", "type": "nth_weekday", "month": 11, "weekday": "thu", "nth": 4},
+    {"key": "christmas", "name": "Christmas Day", "type": "fixed", "month": 12, "day": 25}
+  ]
+}
